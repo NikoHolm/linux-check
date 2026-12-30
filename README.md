@@ -110,7 +110,7 @@ Then call `checkBattery` from inside `runHealthCheck`.
 - [x] CPU information
 - [x] Better UI
 - [x] Color support
+- [x] MacOS support
 - [ ] Battery information
 - [ ] Network information
-- [ ] macOS support
 - [ ] Windows support
